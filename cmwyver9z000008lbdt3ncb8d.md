@@ -1,7 +1,7 @@
 ---
 title: "The A-Z Weekly Wrap: 27th November, 2026"
 seoTitle: "The A-Z Weekly Wrap: Azure Updates 27th Nov 2026"
-seoDescription: "Azure updates for 27 Nov 2026: Microsoft Foundry agent governance & insights, Java 8–17 retirement dates, Ultra disk zonal DR, and ECMP routing."
+seoDescription: "Azure updates for 27th Nov 2026: Microsoft Foundry agent governance & insights, Java 8–17 retirement dates, Ultra disk zonal DR, and ECMP routing."
 datePublished: 2026-11-27T11:00:00.000Z
 cuid: cmwyver9z000008lbdt3ncb8d
 slug: weekly-wrap-27112026
