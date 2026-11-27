@@ -5,7 +5,7 @@ seoDescription: "Azure updates for 27th Nov 2026: Microsoft Foundry agent govern
 datePublished: 2026-11-27T11:00:00.000Z
 cuid: cmwyver9z000008lbdt3ncb8d
 slug: weekly-wrap-27112026
-cover: https://cdn.hashnode.com/uploads/covers/6862cf4acc277a35bb68ec0f/39dfc6d1-9158-4f48-aca8-c6f1fe2c3c5b.jpg
+cover: https://cdn.hashnode.com/uploads/covers/6862cf4acc277a35bb68ec0f/7913b38e-6cc1-4c0b-b478-2f1f152cf8b9.jpg
 ogImage: https://cdn.hashnode.com/uploads/og-images/6862cf4acc277a35bb68ec0f/637da7c6-6c2c-4b14-ae33-1c1e0f87d171.jpg
 tags: ai, microsoft, azure, cloud-computing, azure-networking, ai-agents
 
