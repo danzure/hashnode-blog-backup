@@ -1,5 +1,5 @@
 ---
-title: "The A-Z Weekly Wrap: 20th November, 2026 (Microsoft Ignite Special 2026)"
+title: "The A-Z Weekly Wrap: 20th November, 2026 (Microsoft Ignite 2026 Edition)"
 seoTitle: "The A-Z Weekly Wrap: Azure Updates 20th Nov 2026"
 seoDescription: "Latest Azure platform updates for the 20th November 2026, covering key announcements from Microsoft Ignite "
 datePublished: 2026-11-20T15:48:35.834Z
