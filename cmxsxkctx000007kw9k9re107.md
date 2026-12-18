@@ -7,6 +7,7 @@ cuid: cmxsxkctx000007kw9k9re107
 slug: weekly-wrap-18122026
 cover: https://cdn.hashnode.com/uploads/covers/6862cf4acc277a35bb68ec0f/2270932f-1114-4422-92ea-0e3f9a27202f.jpg
 ogImage: https://cdn.hashnode.com/uploads/og-images/6862cf4acc277a35bb68ec0f/bc33d19c-38f4-4f76-8e9b-307d97c32132.jpg
+tags: ai, microsoft, azure, devops, containers, compute, platform, atozazure
 
 ---
 
